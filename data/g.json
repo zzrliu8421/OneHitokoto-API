@@ -20680,7 +20680,7 @@
   {
     "id": 12845,
     "uuid": "3c513157-ed8a-4350-bf22-60ea809d377e",
-    "hitokoto": "径曲桥横，精诚难通。",
+    "hitokoto": "径曲桥横，���诚难通。",
     "type": "g",
     "from": "吹梦到西洲",
     "from_who": "颀鞍",
@@ -26350,7 +26350,7 @@
   {
     "id": 13487,
     "uuid": "f7d5bcb4-5a45-4f16-981a-90a1f0660731",
-    "hitokoto": "我常常追忆过去。生命瞬间定格在脑海。我将背后的时间裁剪、折叠、蜷曲，揉捻成天上朵朵白云。",
+    "hitokoto": "我常常追忆过去。生命瞬间定格在脑海。我将���后的时间裁剪、折叠、蜷曲，揉捻成天上朵朵白云。",
     "type": "g",
     "from": "2025省选联考",
     "from_who": null,
@@ -26794,5 +26794,47 @@
     "commit_from": "web",
     "created_at": "1797166018",
     "length": 28
+  },
+  {
+    "id": 13726,
+    "uuid": "6f56253a-920a-45b7-a555-52f9ccb4962f",
+    "hitokoto": "有勇者的赛场之上从不缺奇迹。",
+    "type": "g",
+    "from": "征程",
+    "from_who": "O2O男团",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797418686",
+    "length": 14
+  },
+  {
+    "id": 13727,
+    "uuid": "d796b92e-7f2f-4621-baab-1f8fd71d72cf",
+    "hitokoto": "解不开的明天，困在今天的原点。",
+    "type": "g",
+    "from": "有一天我会放弃音乐",
+    "from_who": "grassP",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797419598",
+    "length": 15
+  },
+  {
+    "id": 13729,
+    "uuid": "f0cc8865-f932-4248-a327-c126a4f630e9",
+    "hitokoto": "也想要名垂青史，偏人们却只传颂有关天才的故事。",
+    "type": "g",
+    "from": "譬如我",
+    "from_who": "姜洄",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797422175",
+    "length": 23
   }
 ]
